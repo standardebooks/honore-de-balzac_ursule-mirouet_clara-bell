@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/honore-de-balzac/ursule-mirouet/clara-bell</dc:identifier>
 		<dc:date>2025-02-23T04:22:43Z</dc:date>
@@ -44,12 +44,12 @@
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta id="collection-2" property="belongs-to-collection">The Human Comedy: Scenes from Provincial Life</meta>
 		<meta property="collection-type" refines="#collection-2">series</meta>
-		<dc:description id="description">A young girl grows up in the care of her uncle and his friends, while his heirs scheme to prevent her from inheriting anything.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A young girl grows up in the care of her uncle and his friends, while his heirs scheme to prevent her from inheriting anything.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;When Doctor Minoret moves to Nemours with a baby girl in tow, his relatives and heirs are alarmed. The seventy-one-year-old doctor is wealthy, and his heirs were already mentally dividing up the spoils amongst themselves. They didn’t want a new candidate for the doctor’s affection interfering with their inheritance.&lt;/p&gt;
 			&lt;p&gt;The doctor soon makes friends of the local curé, a retired military man, and the local justice of the peace. Together the men dote on Ursule, the illegitimate daughter of the doctor’s nephew, and bring her up in an unconventional yet loving environment. The heirs, to whom the doctor has made plain he does not care to socialize, continue to fume and fret and scheme.&lt;/p&gt;
 			&lt;p&gt;When Ursule becomes a teenager and begins to notice young men, and one in particular, the doctor at last begins to decline. He makes arrangements to provide for Ursule after he’s gone, but the heirs are on heightened alert, and the drama of whether Ursule will be provided for or completely disinherited begins.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://archive.org/details/worksofhonorde06balzuoft</dc:source>
 		<meta property="schema:wordCount">84821</meta>

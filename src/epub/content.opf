@@ -44,7 +44,7 @@
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta id="collection-2" property="belongs-to-collection">The Human Comedy: Scenes from Provincial Life</meta>
 		<meta property="collection-type" refines="#collection-2">series</meta>
-		<dc:abstract>A young girl grows up in the care of her uncle and his friends, while his heirs scheme to prevent her from inheriting anything.</dc:abstract>
+		<meta property="schema:abstract">A young girl grows up in the care of her uncle and his friends, while his heirs scheme to prevent her from inheriting anything.</meta>
 		<dc:description>
 			&lt;p&gt;When Doctor Minoret moves to Nemours with a baby girl in tow, his relatives and heirs are alarmed. The seventy-one-year-old doctor is wealthy, and his heirs were already mentally dividing up the spoils amongst themselves. They didn’t want a new candidate for the doctor’s affection interfering with their inheritance.&lt;/p&gt;
 			&lt;p&gt;The doctor soon makes friends of the local curé, a retired military man, and the local justice of the peace. Together the men dote on Ursule, the illegitimate daughter of the doctor’s nephew, and bring her up in an unconventional yet loving environment. The heirs, to whom the doctor has made plain he does not care to socialize, continue to fume and fret and scheme.&lt;/p&gt;

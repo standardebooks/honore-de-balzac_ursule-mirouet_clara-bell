@@ -31,12 +31,12 @@
 		<dc:title id="title">Ursule Mirouët</dc:title>
 		<meta property="file-as" refines="#title">Ursule Mirouët</meta>
 		<dc:subject id="subject-1">Paris (France)--Fiction</dc:subject>
-		<dc:subject id="subject-2">France--Social life and customs--19th century--Fiction</dc:subject>
-		<dc:subject id="subject-3">French fiction--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008109262</meta>
+		<dc:subject id="subject-2">France--Social life and customs--19th century--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85051505</meta>
+		<dc:subject id="subject-3">French fiction--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
